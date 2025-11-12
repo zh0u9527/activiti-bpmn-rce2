@@ -1,4 +1,4 @@
-package org.example;
+package com.example;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
 import com.fasterxml.jackson.databind.node.ObjectNode;
